@@ -24,6 +24,8 @@ ZONES = [
     ('협곡 진입로', 'skoll_path'), 
     ('수호자의 안식처', 'eldergrove'),
     ('붉은숲 피난처', 'crimson_refuge'),
+    ('암초섬', 'coral_reef'),
+    ('해적의 본거지', 'pirate_hideout'),
     ('망국의 병기창', 'forgotten_castle_arsenal'),
     ('고요한 숲길', 'twin_grove'),
 ]
